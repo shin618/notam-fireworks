@@ -1230,6 +1230,25 @@
   "upper_ft": 919,
   "upper_ref": "AGL"
  },
+ "K2895/26": {
+  "areas": [
+   {
+    "lat": 34.717222222222226,
+    "lon": 133.80055555555558,
+    "radius_m": 75.0
+   }
+  ],
+  "end_utc": "2026-12-31T11:30:00+00:00",
+  "first_seen": "2026-12-01",
+  "id": "K2895/26",
+  "location": "RJOB",
+  "place": "OKAYAMA-SHI",
+  "schedule": "",
+  "start_utc": "2026-12-31T11:00:00+00:00",
+  "text": "FROM 2026/12/31 11:00 To 2026/12/31 11:30\n300249 RJAAYNYX\n(K2895/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/010/3443N13348E001\nA)RJOB B)2612311100 C)2612311130\nE)FIREWORKS:\nPLACE: RADIUS 75M CENTER 344302N1334802E\n(OKAYAMA-SHI)\nF)GND G)903FT AGL)",
+  "upper_ft": 903,
+  "upper_ref": "AGL"
+ },
  "L4071/26": {
   "areas": [
    {
