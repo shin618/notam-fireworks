@@ -42,6 +42,25 @@
   "upper_ft": 1379,
   "upper_ref": "AGL"
  },
+ "A1759/26": {
+  "areas": [
+   {
+    "lat": 35.8775,
+    "lon": 140.27555555555557,
+    "radius_m": 70.0
+   }
+  ],
+  "end_utc": "2026-12-19T10:00:00+00:00",
+  "first_seen": "2026-12-02",
+  "id": "A1759/26",
+  "location": "RJAA",
+  "place": "INASHIKI-GUN IN IBARAKI",
+  "schedule": "",
+  "start_utc": "2026-12-19T08:30:00+00:00",
+  "text": "FROM 2026/12/19 08:30 To 2026/12/19 10:00\n020319 RJAAYNYX\n(A1759/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/3553N14017E001\nA)RJAA B)2612190830 C)2612191000\nE)FIREWORKS:\nPLACE: RADIUS 70M CENTER 355239N1401632E\n(INASHIKI-GUN IN IBARAKI)\nF)GND G)755FT AGL)",
+  "upper_ft": 755,
+  "upper_ref": "AGL"
+ },
  "B2704/26": {
   "areas": [
    {

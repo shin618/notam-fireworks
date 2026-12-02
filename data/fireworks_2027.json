@@ -112,5 +112,43 @@
   "text": "FROM 2027/02/21 11:20 To 2027/02/21 11:45\n241031 RJAAYNYX\n(R2031/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/016/3506N13905E001\nA)RJJJ B)2702211120 C)2702211145\nE)FIREWORKS:\nPLACE: RADIUS 150M CENTER 350531N1390443E\n(ATAMI-SHI IN SHIZUOKA)\nF)GND G)1543FT AGL)",
   "upper_ft": 1543,
   "upper_ref": "AGL"
+ },
+ "R2079/26": {
+  "areas": [
+   {
+    "lat": 43.80972222222222,
+    "lon": 143.9188888888889,
+    "radius_m": 75.0
+   }
+  ],
+  "end_utc": "2027-01-10T10:30:00+00:00",
+  "first_seen": "2026-12-02",
+  "id": "R2079/26",
+  "location": "RJJJ",
+  "place": "KITAMI-SHI IN HOKKAIDO",
+  "schedule": "",
+  "start_utc": "2027-01-10T08:30:00+00:00",
+  "text": "FROM 2027/01/10 08:30 To 2027/01/10 10:30\n020313 RJAAYNYX\n(R2079/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/010/4349N14355E001\nA)RJJJ B)2701100830 C)2701101030\nE)FIREWORKS:\nPLACE: RADIUS 75M CENTER 434835N1435508E\n(KITAMI-SHI IN HOKKAIDO)\nF)GND G)903FT AGL)",
+  "upper_ft": 903,
+  "upper_ref": "AGL"
+ },
+ "R2080/26": {
+  "areas": [
+   {
+    "lat": 40.83388888888889,
+    "lon": 140.73888888888888,
+    "radius_m": 110.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:15:00+00:00",
+  "first_seen": "2026-12-02",
+  "id": "R2080/26",
+  "location": "RJJJ",
+  "place": "AOMORI-SHI",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:15\n020314 RJAAYNYX\n(R2080/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/011/4050N14044E001\nA)RJJJ B)2612311500 C)2612311515\nE)FIREWORKS:\nPLACE: RADIUS 110M CENTER 405002N1404420E\n(AOMORI-SHI)\nF)GND G)1083FT AGL)",
+  "upper_ft": 1083,
+  "upper_ref": "AGL"
  }
 }
