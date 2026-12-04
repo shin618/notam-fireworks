@@ -1,4 +1,23 @@
 {
+ "H4565/26": {
+  "areas": [
+   {
+    "lat": 26.131666666666668,
+    "lon": 127.64972222222222,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T16:00:00+00:00",
+  "first_seen": "2026-12-04",
+  "id": "H4565/26",
+  "location": "ROAH",
+  "place": "ITOMAN-SHI IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 16:00\n040022 RJAAYNYX\n(H4565/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/2608N12739E001\nA)ROAH B)2612311500 C)2612311600\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 260754N1273859E\n(ITOMAN-SHI IN OKINAWA)\nF)GND G)706FT AGL)",
+  "upper_ft": 706,
+  "upper_ref": "AGL"
+ },
  "I6441/26": {
   "areas": [
    {
