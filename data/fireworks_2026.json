@@ -1287,6 +1287,25 @@
   "upper_ft": 903,
   "upper_ref": "AGL"
  },
+ "K2955/26": {
+  "areas": [
+   {
+    "lat": 32.89805555555556,
+    "lon": 129.95027777777776,
+    "radius_m": 35.0
+   }
+  ],
+  "end_utc": "2026-12-20T12:10:00+00:00",
+  "first_seen": "2026-12-07",
+  "id": "K2955/26",
+  "location": "RJFU",
+  "place": "OMURA-SHI IN NAGASAKI",
+  "schedule": "",
+  "start_utc": "2026-12-20T11:48:00+00:00",
+  "text": "FROM 2026/12/20 11:48 To 2026/12/20 12:10\n070141 RJAAYNYX\n(K2955/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/004/3254N12957E001\nA)RJFU B)2612201148 C)2612201210\nE)FIREWORKS:\nPLACE: RADIUS 35M CENTER 325353N1295701E\n(OMURA-SHI IN NAGASAKI)\nF)GND G)378FT AGL)",
+  "upper_ft": 378,
+  "upper_ref": "AGL"
+ },
  "L4071/26": {
   "areas": [
    {
