@@ -1078,6 +1078,35 @@
   "upper_ft": 821,
   "upper_ref": "AGL"
  },
+ "J2537/26": {
+  "areas": [
+   {
+    "lat": 35.63027777777778,
+    "lon": 139.76611111111112,
+    "radius_m": 50.0
+   },
+   {
+    "lat": 35.63111111111111,
+    "lon": 139.76694444444445,
+    "radius_m": 50.0
+   },
+   {
+    "lat": 35.632222222222225,
+    "lon": 139.76777777777778,
+    "radius_m": 50.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:05:00+00:00",
+  "first_seen": "2026-12-08",
+  "id": "J2537/26",
+  "location": "RJTT",
+  "place": "MINATO-KU IN TOKYO",
+  "schedule": "0900/0905 1100/1105 1400/1405 1430/1505",
+  "start_utc": "2026-12-31T09:00:00+00:00",
+  "text": "FROM 2026/12/31 09:00 To 2026/12/31 15:05\n070311 RJAAYNYX\n(J2537/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/005/3538N13946E001\nA)RJTT B)2612310900 C)2612311505\nD)0900/0905 1100/1105 1400/1405 1430/1505\nE)FIREWORKS:\n(1)PLACE: RADIUS 50M CENTER 353749N1394558E\n(2)PLACE: RADIUS 50M CENTER 353752N1394601E\n(3)PLACE: RADIUS 50M CENTER 353756N1394604E\n(MINATO-KU IN TOKYO)\nF)GND G)493FT AGL)",
+  "upper_ft": 493,
+  "upper_ref": "AGL"
+ },
  "K2335/26": {
   "areas": [
    {
@@ -3100,6 +3129,25 @@
   "start_utc": "2026-12-26T09:20:00+00:00",
   "text": "FROM 2026/12/26 09:20 To 2026/12/26 10:20\n040021 RJAAYNYX\n(R2087/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/014/3505N13653E001\nA)RJJJ B)2612260920 C)2612261020\nE)FIREWORKS:\nPLACE: RADIUS 125M CENTER 350512.5N1365255.3E\n(NAGOYA-SHI IN AICHI)\nF)GND G)1329FT AGL)",
   "upper_ft": 1329,
+  "upper_ref": "AGL"
+ },
+ "R2094/26": {
+  "areas": [
+   {
+    "lat": 34.23833333333334,
+    "lon": 132.54194444444445,
+    "radius_m": 125.0
+   }
+  ],
+  "end_utc": "2026-12-19T12:00:00+00:00",
+  "first_seen": "2026-12-08",
+  "id": "R2094/26",
+  "location": "RJJJ",
+  "place": "KURE-SHI IN HIROSHIMA",
+  "schedule": "",
+  "start_utc": "2026-12-19T09:00:00+00:00",
+  "text": "FROM 2026/12/19 09:00 To 2026/12/19 12:00\n070505 RJAAYNYX\n(R2094/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/012/3414N13233E001\nA)RJJJ B)2612190900 C)2612191200\nE)FIREWORKS:\nPLACE: RADIUS 125M CENTER 341418N1323231E\n(KURE-SHI IN HIROSHIMA)\nF)GND G)1149FT AGL)",
+  "upper_ft": 1149,
   "upper_ref": "AGL"
  }
 }
