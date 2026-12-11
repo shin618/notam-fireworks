@@ -926,6 +926,25 @@
   "upper_ft": 903,
   "upper_ref": "AGL"
  },
+ "I6979/26": {
+  "areas": [
+   {
+    "lat": 35.37222222222222,
+    "lon": 136.8763888888889,
+    "radius_m": 65.0
+   }
+  ],
+  "end_utc": "2026-12-12T09:30:00+00:00",
+  "first_seen": "2026-12-11",
+  "id": "I6979/26",
+  "location": "RJNG",
+  "place": "KONAN-SHI IN AICHI",
+  "schedule": "",
+  "start_utc": "2026-12-12T09:00:00+00:00",
+  "text": "FROM 2026/12/12 09:00 To 2026/12/12 09:30\n110037 RJAAYNYX\n(I6979/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/3522N13653E001\nA)RJNG B)2612120900 C)2612120930\nE)FIREWORKS:\nPLACE: RADIUS 65M CENTER 352220N1365235E\n(KONAN-SHI IN AICHI)\nF)GND G)739FT AGL)",
+  "upper_ft": 739,
+  "upper_ref": "AGL"
+ },
  "J1927/26": {
   "areas": [
    {
