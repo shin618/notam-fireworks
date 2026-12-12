@@ -56,6 +56,25 @@
   "upper_ft": 197,
   "upper_ref": "AGL"
  },
+ "I6994/26": {
+  "areas": [
+   {
+    "lat": 34.82166666666667,
+    "lon": 138.29305555555555,
+    "radius_m": 50.0
+   }
+  ],
+  "end_utc": "2026-12-31T23:10:00+00:00",
+  "first_seen": "2026-12-12",
+  "id": "I6994/26",
+  "location": "RJNY",
+  "place": "YAIZU-SHI IN SHIZUOKA",
+  "schedule": "1500/1510 2100/2110 2300/2310",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 23:10\n111246 RJAAYNYX\n(I6994/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/004/3449N13818E001\nA)RJNY B)2612311500 C)2612312310\nD)1500/1510 2100/2110 2300/2310\nE)FIREWORKS:\nPLACE: RADIUS 50M CENTER 344918N1381735E\n(YAIZU-SHI IN SHIZUOKA)\nF)GND G)394FT AGL)",
+  "upper_ft": 394,
+  "upper_ref": "AGL"
+ },
  "N4491/26": {
   "areas": [
    {
