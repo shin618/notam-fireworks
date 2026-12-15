@@ -75,6 +75,25 @@
   "upper_ft": 394,
   "upper_ref": "AGL"
  },
+ "M1782/26": {
+  "areas": [
+   {
+    "lat": 33.566944444444445,
+    "lon": 133.64083333333332,
+    "radius_m": 70.0
+   }
+  ],
+  "end_utc": "2027-01-03T11:00:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "M1782/26",
+  "location": "RJOK",
+  "place": "NANKOKU-SHI IN KOCHI",
+  "schedule": "",
+  "start_utc": "2027-01-03T09:00:00+00:00",
+  "text": "FROM 2027/01/03 09:00 To 2027/01/03 11:00\n140434 RJAAYNYX\n(M1782/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/3334N13338E001\nA)RJOK B)2701030900 C)2701031100\nE)FIREWORKS:\nPLACE: RADIUS 70M CENTER 333401N1333827E\n(NANKOKU-SHI IN KOCHI)\nF)GND G)755FT AGL)",
+  "upper_ft": 755,
+  "upper_ref": "AGL"
+ },
  "N4491/26": {
   "areas": [
    {
@@ -187,6 +206,101 @@
   "start_utc": "2026-12-31T15:00:00+00:00",
   "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:15\n020314 RJAAYNYX\n(R2080/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/011/4050N14044E001\nA)RJJJ B)2612311500 C)2612311515\nE)FIREWORKS:\nPLACE: RADIUS 110M CENTER 405002N1404420E\n(AOMORI-SHI)\nF)GND G)1083FT AGL)",
   "upper_ft": 1083,
+  "upper_ref": "AGL"
+ },
+ "R2110/26": {
+  "areas": [
+   {
+    "lat": 34.63388888888889,
+    "lon": 138.20083333333332,
+    "radius_m": 140.0
+   }
+  ],
+  "end_utc": "2027-01-22T11:00:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2110/26",
+  "location": "RJJJ",
+  "place": "MAKINOHARA-SHI IN SHIZUOKA",
+  "schedule": "",
+  "start_utc": "2027-01-22T09:30:00+00:00",
+  "text": "FROM 2027/01/22 09:30 To 2027/01/22 11:00\n140502 RJAAYNYX\n(R2110/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/016/3438N13812E001\nA)RJJJ B)2701220930 C)2701221100\nE)FIREWORKS:\nPLACE: RADIUS 140M CENTER 343802N1381203E\n(MAKINOHARA-SHI IN SHIZUOKA)\nF)GND G)1543FT AGL)",
+  "upper_ft": 1543,
+  "upper_ref": "AGL"
+ },
+ "R2113/26": {
+  "areas": [
+   {
+    "lat": 26.5075,
+    "lon": 127.85694444444444,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2113/26",
+  "location": "RJJJ",
+  "place": "KUNIGAMI-GUN IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n140842 RJAAYNYX\n(R2113/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2630N12751E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 263027N1275125E\n(KUNIGAMI-GUN IN OKINAWA)\nF)GND G)722FT AGL)",
+  "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
+ "R2117/26": {
+  "areas": [
+   {
+    "lat": 26.459444444444443,
+    "lon": 127.81,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2117/26",
+  "location": "RJJJ",
+  "place": "KUNIGAMI-GUN IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n140851 RJAAYNYX\n(R2117/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2628N12749E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 262734N1274836E\n(KUNIGAMI-GUN IN OKINAWA)\nF)GND G)722FT AGL)",
+  "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
+ "R2118/26": {
+  "areas": [
+   {
+    "lat": 26.512777777777778,
+    "lon": 127.86722222222221,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2118/26",
+  "location": "RJJJ",
+  "place": "KUNIGAMI-GUN IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n140852 RJAAYNYX\n(R2118/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2631N12752E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 263046N1275202E\n(KUNIGAMI-GUN IN OKINAWA)\nF)GND G)722FT AGL)",
+  "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
+ "R2119/26": {
+  "areas": [
+   {
+    "lat": 26.533055555555556,
+    "lon": 127.92944444444444,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2119/26",
+  "location": "RJJJ",
+  "place": "NAGO-SHI IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n140906 RJAAYNYX\n(R2119/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2632N12756E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 263159N1275546E\n(NAGO-SHI IN OKINAWA)\nF)GND G)722FT AGL)",
+  "upper_ft": 722,
   "upper_ref": "AGL"
  }
 }

@@ -945,6 +945,25 @@
   "upper_ft": 739,
   "upper_ref": "AGL"
  },
+ "I7052/26": {
+  "areas": [
+   {
+    "lat": 26.31861111111111,
+    "lon": 127.75055555555555,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2027-01-01T12:00:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "I7052/26",
+  "location": "RODN",
+  "place": "NAKAGAMI-GUN IN OKINAWA",
+  "schedule": "1000/1200",
+  "start_utc": "2026-12-31T10:00:00+00:00",
+  "text": "FROM 2026/12/31 10:00 To 2027/01/01 12:00\n140840 RJAAYNYX\n(I7052/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/2619N12745E001\nA)RODN B)2612311000 C)2701011200\nD)1000/1200\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 261907N1274502E\n(NAKAGAMI-GUN IN OKINAWA)\nF)GND G)722FT AGL)",
+  "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
  "J1927/26": {
   "areas": [
    {
@@ -1352,6 +1371,25 @@
   "start_utc": "2026-12-20T11:48:00+00:00",
   "text": "FROM 2026/12/20 11:48 To 2026/12/20 12:10\n070141 RJAAYNYX\n(K2955/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/004/3254N12957E001\nA)RJFU B)2612201148 C)2612201210\nE)FIREWORKS:\nPLACE: RADIUS 35M CENTER 325353N1295701E\n(OMURA-SHI IN NAGASAKI)\nF)GND G)378FT AGL)",
   "upper_ft": 378,
+  "upper_ref": "AGL"
+ },
+ "K2996/26": {
+  "areas": [
+   {
+    "lat": 32.846944444444446,
+    "lon": 129.95527777777778,
+    "radius_m": 30.0
+   }
+  ],
+  "end_utc": "2026-12-20T10:05:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "K2996/26",
+  "location": "RJFU",
+  "place": "ISAHAYA-SHI IN NAGASAKI",
+  "schedule": "",
+  "start_utc": "2026-12-20T10:00:00+00:00",
+  "text": "FROM 2026/12/20 10:00 To 2026/12/20 10:05\n140431 RJAAYNYX\n(K2996/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/005/3251N12957E001\nA)RJFU B)2612201000 C)2612201005\nE)FIREWORKS:\nPLACE: RADIUS 30M CENTER 325049N1295719E\n(ISAHAYA-SHI IN NAGASAKI)\nF)GND G)493FT AGL)",
+  "upper_ft": 493,
   "upper_ref": "AGL"
  },
  "L4071/26": {
@@ -3186,6 +3224,44 @@
   "start_utc": "2026-12-19T11:08:00+00:00",
   "text": "FROM 2026/12/19 11:08 To 2026/12/19 12:30\n130758 RJAAYNYX\n(R2108/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/015/3317N13131E001\nA)RJJJ B)2612191108 C)2612191230\nE)FIREWORKS:\nPLACE: RADIUS 250M CENTER 331654N1313039E\n(BEPPU-SHI IN OITA)\nF)GND G)1477FT AGL)",
   "upper_ft": 1477,
+  "upper_ref": "AGL"
+ },
+ "R2109/26": {
+  "areas": [
+   {
+    "lat": 42.29055555555556,
+    "lon": 143.30222222222224,
+    "radius_m": 90.0
+   }
+  ],
+  "end_utc": "2026-12-19T09:00:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2109/26",
+  "location": "RJJJ",
+  "place": "HIROO-GUN IN HOKKAIDO",
+  "schedule": "",
+  "start_utc": "2026-12-19T07:00:00+00:00",
+  "text": "FROM 2026/12/19 07:00 To 2026/12/19 09:00\n140501 RJAAYNYX\n(R2109/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/011/4217N14318E001\nA)RJJJ B)2612190700 C)2612190900\nE)FIREWORKS:\nPLACE: RADIUS 90M CENTER 421726N1431808E\n(HIROO-GUN IN HOKKAIDO)\nF)GND G)1018FT AGL)",
+  "upper_ft": 1018,
+  "upper_ref": "AGL"
+ },
+ "R2112/26": {
+  "areas": [
+   {
+    "lat": 33.55083333333333,
+    "lon": 133.53527777777776,
+    "radius_m": 80.0
+   }
+  ],
+  "end_utc": "2026-12-25T12:20:00+00:00",
+  "first_seen": "2026-12-15",
+  "id": "R2112/26",
+  "location": "RJJJ",
+  "place": "KOCHI-SHI",
+  "schedule": "",
+  "start_utc": "2026-12-25T11:40:00+00:00",
+  "text": "FROM 2026/12/25 11:40 To 2026/12/25 12:20\n140838 RJAAYNYX\n(R2112/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/010/3333N13332E001\nA)RJJJ B)2612251140 C)2612251220\nE)FIREWORKS:\nPLACE: RADIUS 80M CENTER 333303N1333207E\n(KOCHI-SHI)\nF)GND G)919FT AGL)",
+  "upper_ft": 919,
   "upper_ref": "AGL"
  }
 }
