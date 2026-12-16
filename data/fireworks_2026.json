@@ -251,6 +251,25 @@
   "upper_ft": 375,
   "upper_ref": "AGL"
  },
+ "G3064/26": {
+  "areas": [
+   {
+    "lat": 34.87305555555555,
+    "lon": 136.83194444444445,
+    "radius_m": 25.0
+   }
+  ],
+  "end_utc": "2026-12-20T10:25:00+00:00",
+  "first_seen": "2026-12-16",
+  "id": "G3064/26",
+  "location": "RJGG",
+  "place": "TOKONAME-SHI IN AICHI",
+  "schedule": "",
+  "start_utc": "2026-12-20T09:45:00+00:00",
+  "text": "FROM 2026/12/20 09:45 To 2026/12/20 10:25\n151538 RJAAYNYX\n(G3064/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/003/3452N13650E001\nA)RJGG B)2612200945 C)2612201025\nE)FIREWORKS:\nPLACE: RADIUS 25M CENTER 345223N1364955E\n(TOKONAME-SHI IN AICHI)\nF)GND G)296FT AGL)",
+  "upper_ft": 296,
+  "upper_ref": "AGL"
+ },
  "H3801/26": {
   "areas": [
    {

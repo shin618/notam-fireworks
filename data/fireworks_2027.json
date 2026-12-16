@@ -75,6 +75,25 @@
   "upper_ft": 394,
   "upper_ref": "AGL"
  },
+ "I7071/26": {
+  "areas": [
+   {
+    "lat": 35.80305555555555,
+    "lon": 140.0361111111111,
+    "radius_m": 25.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:05:00+00:00",
+  "first_seen": "2026-12-16",
+  "id": "I7071/26",
+  "location": "RJTL",
+  "place": "SHIROI-SHI IN CHIBA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:05\n150906 RJAAYNYX\n(I7071/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/003/3548N14002E001\nA)RJTL B)2612311500 C)2612311505\nE)FIREWORKS:\nPLACE: RADIUS 25M CENTER 354811N1400210E\n(SHIROI-SHI IN CHIBA)\nF)GND G)263FT AGL)",
+  "upper_ft": 263,
+  "upper_ref": "AGL"
+ },
  "M1782/26": {
   "areas": [
    {
@@ -301,6 +320,25 @@
   "start_utc": "2026-12-31T15:00:00+00:00",
   "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n140906 RJAAYNYX\n(R2119/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2632N12756E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 263159N1275546E\n(NAGO-SHI IN OKINAWA)\nF)GND G)722FT AGL)",
   "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
+ "R2121/26": {
+  "areas": [
+   {
+    "lat": 40.83388888888889,
+    "lon": 140.73888888888888,
+    "radius_m": 120.0
+   }
+  ],
+  "end_utc": "2027-02-06T10:00:00+00:00",
+  "first_seen": "2026-12-16",
+  "id": "R2121/26",
+  "location": "RJJJ",
+  "place": "AOMORI-SHI",
+  "schedule": "",
+  "start_utc": "2027-02-06T09:45:00+00:00",
+  "text": "FROM 2027/02/06 09:45 To 2027/02/06 10:00\n150906 RJAAYNYX\n(R2121/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/013/4050N14044E001\nA)RJJJ B)2702060945 C)2702061000\nE)FIREWORKS:\nPLACE: RADIUS 120M CENTER 405002N1404420E\n(AOMORI-SHI)\nF)GND G)1214FT AGL)",
+  "upper_ft": 1214,
   "upper_ref": "AGL"
  }
 }
