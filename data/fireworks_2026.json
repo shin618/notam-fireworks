@@ -1791,6 +1791,25 @@
   "upper_ft": 1444,
   "upper_ref": "AGL"
  },
+ "L5491/26": {
+  "areas": [
+   {
+    "lat": 33.94194444444444,
+    "lon": 131.24527777777777,
+    "radius_m": 30.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:15:00+00:00",
+  "first_seen": "2026-12-19",
+  "id": "L5491/26",
+  "location": "RJDC",
+  "place": "UBE-SHI IN YAMAGUCHI",
+  "schedule": "1000/1005 1500/1515",
+  "start_utc": "2026-12-31T10:00:00+00:00",
+  "text": "FROM 2026/12/31 10:00 To 2026/12/31 15:15\n180608 RJAAYNYX\n(L5491/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/004/3357N13115E001\nA)RJDC B)2612311000 C)2612311515\nD)1000/1005 1500/1515\nE)FIREWORKS:\nPLACE: RADIUS 30M CENTER 335631N1311443E\n(UBE-SHI IN YAMAGUCHI)\nF)GND G)361FT AGL)",
+  "upper_ft": 361,
+  "upper_ref": "AGL"
+ },
  "M1289/26": {
   "areas": [
    {
@@ -3300,6 +3319,44 @@
   "start_utc": "2026-12-24T10:00:00+00:00",
   "text": "FROM 2026/12/24 10:00 To 2026/12/24 12:00\n170801 RJAAYNYX\n(R2132/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/014/3651N13658E001\nA)RJJJ B)2612241000 C)2612241200\nE)FIREWORKS:\nPLACE: RADIUS 125M CENTER 365059N1365822E\n(HIMI-SHI IN TOYAMA)\nF)GND G)1329FT AGL)",
   "upper_ft": 1329,
+  "upper_ref": "AGL"
+ },
+ "R2135/26": {
+  "areas": [
+   {
+    "lat": 43.39555555555555,
+    "lon": 144.67916666666665,
+    "radius_m": 125.0
+   }
+  ],
+  "end_utc": "2026-12-30T13:00:00+00:00",
+  "first_seen": "2026-12-19",
+  "id": "R2135/26",
+  "location": "RJJJ",
+  "place": "NOTSUKE-GUN IN HOKKAIDO",
+  "schedule": "",
+  "start_utc": "2026-12-30T11:00:00+00:00",
+  "text": "FROM 2026/12/30 11:00 To 2026/12/30 13:00\n180606 RJAAYNYX\n(R2135/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/014/4324N14441E001\nA)RJJJ B)2612301100 C)2612301300\nE)FIREWORKS:\nPLACE: RADIUS 125M CENTER 432344N1444045E\n(NOTSUKE-GUN IN HOKKAIDO)\nF)GND G)1329FT AGL)",
+  "upper_ft": 1329,
+  "upper_ref": "AGL"
+ },
+ "R2138/26": {
+  "areas": [
+   {
+    "lat": 42.29055555555556,
+    "lon": 143.30222222222224,
+    "radius_m": 90.0
+   }
+  ],
+  "end_utc": "2026-12-20T09:00:00+00:00",
+  "first_seen": "2026-12-19",
+  "id": "R2138/26",
+  "location": "RJJJ",
+  "place": "HIROO-GUN IN HOKKAIDO",
+  "schedule": "",
+  "start_utc": "2026-12-20T07:00:00+00:00",
+  "text": "FROM 2026/12/20 07:00 To 2026/12/20 09:00\n180818 RJAAYNYX\n(R2138/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/011/4217N14318E001\nA)RJJJ B)2612200700 C)2612200900\nE)FIREWORKS:\nPLACE: RADIUS 90M CENTER 421726N1431808E\n(HIROO-GUN IN HOKKAIDO)\nF)GND G)1018FT AGL)",
+  "upper_ft": 1018,
   "upper_ref": "AGL"
  }
 }
