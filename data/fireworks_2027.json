@@ -113,6 +113,25 @@
   "upper_ft": 493,
   "upper_ref": "AGL"
  },
+ "I7188/26": {
+  "areas": [
+   {
+    "lat": 31.368055555555557,
+    "lon": 130.8575,
+    "radius_m": 50.0
+   }
+  ],
+  "end_utc": "2027-01-10T03:30:00+00:00",
+  "first_seen": "2026-12-23",
+  "id": "I7188/26",
+  "location": "RJFY",
+  "place": "KANOYA-SHI IN KAGOSHIMA",
+  "schedule": "10 0055/0105 0300/0330",
+  "start_utc": "2027-01-10T00:55:00+00:00",
+  "text": "FROM 2027/01/10 00:55 To 2027/01/10 03:30\n220439 RJAAYNYX\n(I7188/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/004/3122N13051E001\nA)RJFY B)2701100055 C)2701100330\nD)10 0055/0105 0300/0330\nE)FIREWORKS:\nPLACE: RADIUS 50M CENTER 312205N1305127E\n(KANOYA-SHI IN KAGOSHIMA)\nF)GND G)394FT AGL)",
+  "upper_ft": 394,
+  "upper_ref": "AGL"
+ },
  "J2606/26": {
   "areas": [
    {
