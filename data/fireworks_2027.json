@@ -94,6 +94,25 @@
   "upper_ft": 263,
   "upper_ref": "AGL"
  },
+ "I7185/26": {
+  "areas": [
+   {
+    "lat": 43.77861111111111,
+    "lon": 142.35694444444445,
+    "radius_m": 30.0
+   }
+  ],
+  "end_utc": "2027-02-11T10:30:00+00:00",
+  "first_seen": "2026-12-22",
+  "id": "I7185/26",
+  "location": "RJCA",
+  "place": "ASAHIKAWA-SHI IN HOKKAIDO",
+  "schedule": "",
+  "start_utc": "2027-02-11T10:00:00+00:00",
+  "text": "FROM 2027/02/11 10:00 To 2027/02/11 10:30\n220137 RJAAYNYX\n(I7185/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/005/4347N14221E001\nA)RJCA B)2702111000 C)2702111030\nE)FIREWORKS:\nPLACE: RADIUS 30M CENTER 434643N1422125E\n(ASAHIKAWA-SHI IN HOKKAIDO)\nF)GND G)493FT AGL)",
+  "upper_ft": 493,
+  "upper_ref": "AGL"
+ },
  "J2606/26": {
   "areas": [
    {
@@ -472,6 +491,25 @@
   "start_utc": "2026-12-31T15:00:00+00:00",
   "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n180905 RJAAYNYX\n(R2141/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2610N12746E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 261006N1274559E\n(NANJYO-SHI IN OKINAWA)\nF)GND G)722FT AGL)",
   "upper_ft": 722,
+  "upper_ref": "AGL"
+ },
+ "R2144/26": {
+  "areas": [
+   {
+    "lat": 40.08444444444444,
+    "lon": 141.50972222222222,
+    "radius_m": 120.0
+   }
+  ],
+  "end_utc": "2027-02-13T10:00:00+00:00",
+  "first_seen": "2026-12-22",
+  "id": "R2144/26",
+  "location": "RJJJ",
+  "place": "KUJI-SHI IN IWATE",
+  "schedule": "",
+  "start_utc": "2027-02-13T09:00:00+00:00",
+  "text": "FROM 2027/02/13 09:00 To 2027/02/13 10:00\n220126 RJAAYNYX\n(R2144/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/013/4005N14131E001\nA)RJJJ B)2702130900 C)2702131000\nE)FIREWORKS:\nPLACE: RADIUS 120M CENTER 400504N1413035E\n(KUJI-SHI IN IWATE)\nF)GND G)1214FT AGL)",
+  "upper_ft": 1214,
   "upper_ref": "AGL"
  }
 }
