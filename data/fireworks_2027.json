@@ -265,6 +265,25 @@
   "upper_ft": 755,
   "upper_ref": "AGL"
  },
+ "N4805/26": {
+  "areas": [
+   {
+    "lat": 24.728888888888886,
+    "lon": 125.24055555555556,
+    "radius_m": 60.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-26",
+  "id": "N4805/26",
+  "location": "ROMY",
+  "place": "MIYAKOJIMA-SHI IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n250219 RJAAYNYX\n(N4805/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/008/2444N12514E001\nA)ROMY B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 60M CENTER 244344N1251426E\n(MIYAKOJIMA-SHI IN OKINAWA)\nF)GND G)755FT AGL)",
+  "upper_ft": 755,
+  "upper_ref": "AGL"
+ },
  "O2303/26": {
   "areas": [
    {
