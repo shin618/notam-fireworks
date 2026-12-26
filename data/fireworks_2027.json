@@ -549,5 +549,62 @@
   "text": "FROM 2027/02/13 09:00 To 2027/02/13 10:00\n220126 RJAAYNYX\n(R2144/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/013/4005N14131E001\nA)RJJJ B)2702130900 C)2702131000\nE)FIREWORKS:\nPLACE: RADIUS 120M CENTER 400504N1413035E\n(KUJI-SHI IN IWATE)\nF)GND G)1214FT AGL)",
   "upper_ft": 1214,
   "upper_ref": "AGL"
+ },
+ "R2177/26": {
+  "areas": [
+   {
+    "lat": 26.527194444444444,
+    "lon": 127.9256388888889,
+    "radius_m": 65.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-27",
+  "id": "R2177/26",
+  "location": "RJJJ",
+  "place": "KUNIGAMI-GUN IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n260505 RJAAYNYX\n(R2177/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2632N12756E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 65M CENTER 263137.9N1275532.3E\n(KUNIGAMI-GUN IN OKINAWA)\nF)GND G)739FT AGL)",
+  "upper_ft": 739,
+  "upper_ref": "AGL"
+ },
+ "R2178/26": {
+  "areas": [
+   {
+    "lat": 26.438166666666667,
+    "lon": 127.78983333333333,
+    "radius_m": 65.0
+   }
+  ],
+  "end_utc": "2026-12-31T15:10:00+00:00",
+  "first_seen": "2026-12-27",
+  "id": "R2178/26",
+  "location": "RJJJ",
+  "place": "KUNIGAMI-GUN IN OKINAWA",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 15:10\n260513 RJAAYNYX\n(R2178/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/008/2626N12747E001\nA)RJJJ B)2612311500 C)2612311510\nE)FIREWORKS:\nPLACE: RADIUS 65M CENTER 262617.4N1274723.4E\n(KUNIGAMI-GUN IN OKINAWA)\nF)GND G)739FT AGL)",
+  "upper_ft": 739,
+  "upper_ref": "AGL"
+ },
+ "R2179/26": {
+  "areas": [
+   {
+    "lat": 32.98972222222222,
+    "lon": 130.46166666666664,
+    "radius_m": 120.0
+   }
+  ],
+  "end_utc": "2026-12-31T16:00:00+00:00",
+  "first_seen": "2026-12-27",
+  "id": "R2179/26",
+  "location": "RJJJ",
+  "place": "ARAO-SHI IN KUMAMOTO",
+  "schedule": "",
+  "start_utc": "2026-12-31T15:00:00+00:00",
+  "text": "FROM 2026/12/31 15:00 To 2026/12/31 16:00\n260621 RJAAYNYX\n(R2179/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/W/000/013/3259N13028E001\nA)RJJJ B)2612311500 C)2612311600\nE)FIREWORKS:\nPLACE: RADIUS 120M CENTER 325923N1302742E\n(ARAO-SHI IN KUMAMOTO)\nF)GND G)1214FT AGL)",
+  "upper_ft": 1214,
+  "upper_ref": "AGL"
  }
 }
