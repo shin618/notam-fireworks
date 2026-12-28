@@ -132,6 +132,25 @@
   "upper_ft": 394,
   "upper_ref": "AGL"
  },
+ "I7256/26": {
+  "areas": [
+   {
+    "lat": 26.31861111111111,
+    "lon": 127.75055555555555,
+    "radius_m": 80.0
+   }
+  ],
+  "end_utc": "2027-01-30T11:05:00+00:00",
+  "first_seen": "2026-12-29",
+  "id": "I7256/26",
+  "location": "RODN",
+  "place": "NAKAGAMI-GUN IN OKINAWA",
+  "schedule": "02 09 16 23 30 1100/1105",
+  "start_utc": "2027-01-02T11:00:00+00:00",
+  "text": "FROM 2027/01/02 11:00 To 2027/01/30 11:05\n280741 RJAAYNYX\n(I7256/26 NOTAMN\nQ)RJJJ/QWHLW/IV/M/AW/000/009/2619N12745E001\nA)RODN B)2701021100 C)2701301105\nD)02 09 16 23 30 1100/1105\nE)FIREWORKS:\nPLACE: RADIUS 80M CENTER 261907N1274502E\n(NAKAGAMI-GUN IN OKINAWA)\nF)GND G)886FT AGL)",
+  "upper_ft": 886,
+  "upper_ref": "AGL"
+ },
  "J2606/26": {
   "areas": [
    {
